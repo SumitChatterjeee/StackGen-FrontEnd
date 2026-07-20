@@ -53,7 +53,8 @@ export default function NotificationDropdown() {
           absolute
           right-0
           top-14
-          w-96
+          w-[calc(100vw-2rem)]
+          sm:w-96
           bg-zinc-900
           border
           border-zinc-800
